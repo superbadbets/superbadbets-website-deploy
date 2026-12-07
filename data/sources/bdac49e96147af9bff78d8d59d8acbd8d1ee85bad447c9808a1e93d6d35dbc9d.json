@@ -1,0 +1,1 @@
+{"releasedOn":{"$kind":"day","value":"2015-12-31"},"shortRunGdpElasticity":{"qty":0.54,"n":"float","unit":{}},"longRunGdpElasticity":{"qty":1.98,"n":"float","unit":{}},"importGrowthLag":{"qty":-0.18,"n":"float","unit":{}},"errorCorrection":{"qty":-0.58,"n":"float","unit":{}}}

@@ -1,0 +1,1 @@
+{"releasedOn":{"$kind":"day","value":"2026-09-16"},"calendar":[{"start":{"$kind":"day","value":"2026-01-01"},"end":{"$kind":"day","value":"2027-01-01"},"yearEndMidpoint":{"qty":0.041,"n":"float","unit":{}}},{"start":{"$kind":"day","value":"2027-01-01"},"end":{"$kind":"day","value":"2028-01-01"},"yearEndMidpoint":{"qty":0.041,"n":"float","unit":{}}}]}

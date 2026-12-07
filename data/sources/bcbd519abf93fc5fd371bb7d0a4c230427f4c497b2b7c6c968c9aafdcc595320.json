@@ -1,0 +1,1 @@
+{"period":{"$kind":"month","value":"2026-10"},"knownBy":{"$kind":"day","value":"2026-11-24"},"border":{"crude":{"qty":23314000,"n":"float","unit":{"t":[1,1]}},"petroleumProducts":{"qty":2436000,"n":"float","unit":{"t":[1,1]}}},"refinery":{"crudeProcessed":{"qty":24100000,"n":"float","unit":{"t":[1,1]}},"importedCrudeProcessed":{"qty":22000000,"n":"float","unit":{"t":[1,1]}}}}

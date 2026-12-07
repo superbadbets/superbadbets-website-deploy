@@ -1,0 +1,1 @@
+{"availableBy":{"$kind":"day","value":"2019-10-31"},"quantityElasticity":{"qty":-2.53,"n":"float","unit":{}},"standardError":{"qty":0.26,"n":"float","unit":{}},"magnitudeInterval":{"low":{"qty":1.75,"n":"float","unit":{}},"high":{"qty":3.02,"n":"float","unit":{}}}}
